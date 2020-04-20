@@ -1,8 +1,0 @@
-- Create EB app
-- setup:
-  - alta disponibilidad
-  - limitar replicas a 1
-  - RDS básico - postgres 12 - CoronaJobs123$
-  - varaibles de entorno que no inician con RDS_
-  - balanceador de carga de aplicaciones: procesos: editar default: cambiar codigo a 200 y path a `/.well-known/apollo/server-health`
-  - sleccionar archivo Dockerrun.aws.json
